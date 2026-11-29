@@ -1,4 +1,26 @@
-TABLETOP MAP 0.4.0 - DM WINDOWS SETUP
+TABLETOP MAP - DM WINDOWS SETUP
+
+GITHUB INSTALL AND UPDATES
+
+1. Install Node.js 22.12.0 or newer from https://nodejs.org/en/download.
+2. Download TabletopMap-Windows-Setup.zip from
+   https://github.com/bkins/TabletopMap/releases/latest.
+3. Extract All, open the windows folder, and run Install-TabletopMap.cmd.
+   For an existing portable install, export a session backup and stop
+   Tabletop Map first. Paste the complete path to the folder containing
+   session.json when setup prompts you. Setup copies the campaign and maps.
+   Press Enter at that prompt if you're starting a fresh campaign.
+4. Choose Play Tabletop Map from the Windows Start menu.
+5. Between games, close the server window and choose Check for Tabletop Map
+   updates from Start. Confirm the install if a new stable version is offered.
+   Open Play Tabletop Map again when it finishes. Normal play works offline.
+
+The managed campaign folder is %LOCALAPPDATA%\TabletopMap\data. Updates
+keep a pre-update copy under %LOCALAPPDATA%\TabletopMap\backups.
+If you use the optional two-monitor Windows display, choose Install Tabletop
+Map Windows display from Start after installing or updating.
+
+PORTABLE ZIP ALTERNATIVE
 
 1. Install Node.js 22.12.0 or newer from https://nodejs.org/en/download.
    Choose the Windows installer for your computer (usually x64).
@@ -43,7 +65,7 @@ Node/browser and any optional runtime are installed.
 
 UPGRADING OR TRANSFERRING AN EXISTING CAMPAIGN
 - Export a session backup and stop the old app first.
-- Extract 0.4.0 into a new folder. Before its first start, copy the COMPLETE
+- Extract the new portable ZIP into a new folder. Before first start, copy the COMPLETE
   old TabletopMap\data folder into its TabletopMap folder. Do not merge two
   campaigns/data directories. If TABLETOP_DATA is configured, keep that path.
 - This package contains no maps, saved campaigns or private character links.

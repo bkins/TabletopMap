@@ -1,5 +1,11 @@
 # Tabletop Map architecture
 
+## Windows distribution
+
+The per-user launcher selects the newest installed version under `%LOCALAPPDATA%\TabletopMap\versions` and points `TABLETOP_DATA` at the sibling `data` folder. The manager holds an exclusive file lock while the managed server runs and checks the play port before changing installs. It reads the public GitHub stable release, verifies the package SHA-256 digest, stages the payload, and backs up data before moving the completed version into place. Prior binaries and backups remain available for recovery. The optional display runtime is installed per version.
+
+Build both GitHub assets from a Git revision using `windows/Build-WindowsRelease.ps1 -OutputDirectory <directory> -Source <revision>`. Publish the versioned runtime ZIP and setup ZIP on the stable tag matching `package.json`. The existing portable launcher remains available.
+
 ## Ownership and state
 
 `server.js` hosts the DM and table routes and owns one saved workspace, with multiple campaigns and their sessions. DM JSON mutations are serialized, guarded by expected revision, validated by `model.js`, and committed through `store.js` before publication. Local DM routes trust the local computer. The server rejects writes with unrelated browser origins and restricts Host to loopback or a detected local IPv4 interface address. The optional character extension adds a narrowly restricted LAN controller surface, described below.
