@@ -2,6 +2,12 @@
 
 A local, offline browser application for gradual discovery at an in-person D&D table. The DM sees the complete player-facing map, editable discovery, and a player composition preview. The table window shows only the composited revealed map. Physical miniatures stay in place because table geometry starts locked and can only change deliberately from the DM controls.
 
+## Install and update on Windows
+
+Install Node.js 22.12.0 or newer, extract **TabletopMap-Windows-Setup.zip** from the [latest GitHub release](https://github.com/bkins/TabletopMap/releases/latest), and run `windows\Install-TabletopMap.cmd`. If moving from a portable installation, export a campaign backup, stop the old server, and supply the directory containing its `session.json` when prompted. Setup copies that directory into the managed installation. Select **Play Tabletop Map** from Start.
+
+Between sessions, close the server window and select **Check for Tabletop Map updates** from Start. Confirm the offered version, then launch again from Start. The package is verified against GitHub's SHA-256 digest. Each update saves a complete copy of the managed data directory under `%LOCALAPPDATA%\TabletopMap\backups` when there is data to back up. Normal play works offline. If you use the optional two-monitor runtime, run **Install Tabletop Map Windows display** from Start for each new version.
+
 ## Campaign workspace — 0.4.0
 
 The DM view has **Map Setup** for preparation and **Game-Play** for the game. Both modes use the same map canvas and token objects; switching tabs preserves pending edits, DM navigation and player connections. Apply/Save desired edits before reloading: unapplied form drafts belong to this browser page only.

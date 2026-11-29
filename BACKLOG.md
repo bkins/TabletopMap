@@ -1,5 +1,9 @@
 # Tabletop Map future capabilities
 
+## TM-H — GitHub Windows installation and updates
+
+In Progress. A DM can install the stable release from GitHub, bring an existing campaign forward, and apply a verified update on demand between games. Acceptance includes preserving campaigns and map assets, keeping a pre-update backup, and launching offline from the same Start menu shortcut. DM review remains pending.
+
 Ben authorized remaining backlog implementation on October 19 after accepting the Phase 1 interface. Stories TM-A through TM-F are implemented in the separate 0.4.0 review candidate; automated verification passes and human acceptance remains pending. TM-G remains optional/deferred as specified below. No repository backlog convention existed at review time, so these stable local story IDs provide a planning reference.
 
 ## Recommended planning sequence
